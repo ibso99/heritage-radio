@@ -1,0 +1,85 @@
+{
+  "title": "The Song on the Way to the Coffee Farm",
+  "language": "om",
+  "duration_seconds": 75,
+  "music": {
+    "cue": "Quiet original instrumental pulse following the walking rhythm. Leave room for the voice.",
+    "family_song_reference": "https://www.youtube.com/watch?v=mEzA5pHBnlA&t=209s"
+  },
+  "style": "Warm hand-painted illustration with subtle paper texture, amber light, earthy red paths and natural greens. Keep the main subject within the center for both horizontal and vertical crops. Use anonymous figures viewed from behind or cropped below the face. Include only the subjects specified for each shot.",
+  "shots": [
+    {
+      "id": "s01",
+      "duration_seconds": 7,
+      "image_prompt": "Close-up of the ta'ee as a hand lifts it.",
+      "motion_prompt": "Slow push toward the bamboo weave.",
+      "narration": "Gaafan ijoollee ture, maatii koo wajjin gara baddaa bunaa keenyaa deemna turre.",
+      "subtitle_en": "When I was a child, we used to walk to our family’s coffee fields in the highlands."
+    },
+    {
+      "id": "s02",
+      "duration_seconds": 10,
+      "image_prompt": "Medium rear view of the same three family members walking away together on the reddish highland footpath: a child on the left, a shorter adult in a rust-colored top in the middle, and a taller adult in a muted green shirt at right. All three people are clearly visible, with their backs and legs unobstructed. The taller adult carries a compact woven ta'ee by its handle in one hand beside the outer thigh. The basket is smaller than the adult's head and hangs below the waist. The middle adult carries a small cloth-wrapped meal low at their side. The family is the main subject, framed closer than in the wide walking shot, with the trio and both items together within the center of the frame.",
+      "motion_prompt": "Follow the basket as it sways.",
+      "narration": "Nyaataa fi ta'ee lemmaanirra hojjatamee qabannee deemna turre.",
+      "subtitle_en": "We carried food and a basket made from bamboo."
+    },
+    {
+      "id": "s03",
+      "duration_seconds": 10,
+      "image_prompt": "Ground-level shot of three pairs of feet and lower legs walking together along a reddish earth footpath. The path runs through the center, with grass and leaf litter at the edges. Focus on the different steps and the dust rising from the path. Crop the people above the knees. No basket in this shot.",
+      "motion_prompt": "Track gently alongside the footsteps.",
+      "narration": "Karaa irratti ni sirbina turre. Sirbichi akka kaka'umsaatti nu jajjabeessa ture.",
+      "subtitle_en": "We sang along the way. The song gave us energy to keep going."
+    },
+    {
+      "id": "s04",
+      "duration_seconds": 5,
+      "image_prompt": "Wide rear view of a small family walking away together up a winding reddish earth footpath on a green Ethiopian highland slope. The walkers are small in the landscape, centered on the bend below a line of trees. Their bodies and the path are the subjects. No foreground basket or hands.",
+      "motion_prompt": "Gentle forward movement; leave an audible pause.",
+      "narration": "",
+      "subtitle_en": ""
+    },
+    {
+      "id": "s05",
+      "duration_seconds": 10,
+      "image_prompt": "Wide establishing view from a narrow reddish earth footpath as it opens onto a family coffee farm on a green Ethiopian highland slope. Coffee shrubs with broad glossy leaves and clusters of red coffee cherries grow on both sides. Show the path, the hillside and the coffee shrubs within the central portion of the frame. Landscape only, no people or basket.",
+      "motion_prompt": "Slow reveal from behind the leaves.",
+      "narration": "Buna funnaanne.",
+      "subtitle_en": "When we reached the coffee fields, we picked coffee and dropped it into our basket."
+    },
+    {
+      "id": "s06",
+      "duration_seconds": 10,
+      "image_prompt": "Intimate close-up at the family coffee farm. One hand gently pinches a single ripe red coffee cherry where its stem meets a living coffee branch, about to pick it. Several other red cherries are still attached beside glossy green leaves. Place the fingertips and the cherry at the center of the frame so both are visible in a narrow portrait crop. Behind the branch, softly painted coffee rows and a reddish dirt path echo the farm reveal. Warm amber sunlight, leafy green shadows and subtle paper grain. Fill the whole frame with the farm scene.",
+      "motion_prompt": "Fixed camera. The fingers gently detach one ripe red coffee cherry from the branch and draw it away. The nearby leaves move slightly and settle. Preserve the hand, composition, and illustrated style of the starting frame.",
+      "narration": "",
+      "subtitle_en": ""
+    },
+    {
+      "id": "s07",
+      "duration_seconds": 12,
+      "image_prompt": "Close-up looking down into the ta'ee, a woven bamboo basket with its lid open. Freshly picked red coffee cherries, small round fruits clustered together, pile up inside. A few more coffee cherries fall from a hand at the top of the center of the frame. Coffee leaves and earthy farm ground in the background. The harvest is entirely coffee cherries.",
+      "motion_prompt": "Slow push toward the basket.",
+      "narration": "Ergan guddadheee booda, sirba sana deebisees dhaga’e. Yeroo sanan hubadhe. Sirba jaalalaa akka ture!",
+      "subtitle_en": "When I was grown, I heard the song again. That’s when I realized it was a love song!"
+    },
+    {
+      "id": "s08",
+      "duration_seconds": 8,
+      "image_prompt": "Wide quiet view looking down the same winding reddish earth footpath on the green Ethiopian highland slope, now empty. The bend and line of trees echo the earlier walking scene. Keep the path centered through the frame, with soft afternoon light across it. Landscape only, no people, basket, or foreground hands.",
+      "motion_prompt": "Slow pull back.",
+      "narration": "Har’as sirba sana yeroon dhaga’u, karaa sana irra deebi’ee deemaa akkan jiru natti fakkaata.",
+      "subtitle_en": "Even now, when I hear it, I feel like I’m walking that path again."
+    },
+    {
+      "id": "s09",
+      "duration_seconds": 3,
+      "image_prompt": "Black end card. Add the title text in post.",
+      "motion_prompt": "Static.",
+      "narration": "",
+      "subtitle_en": ""
+    }
+  ],
+  "end_card": "Made with AI"
+}

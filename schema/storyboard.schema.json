@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "title",
+    "language",
+    "duration_seconds",
+    "music",
+    "style",
+    "shots",
+    "end_card"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language": {
+      "const": "om"
+    },
+    "duration_seconds": {
+      "type": "integer",
+      "minimum": 60,
+      "maximum": 90
+    },
+    "music": {
+      "type": "object",
+      "required": [
+        "cue",
+        "family_song_reference"
+      ],
+      "properties": {
+        "cue": {
+          "type": "string"
+        },
+        "family_song_reference": {
+          "type": "string"
+        }
+      }
+    },
+    "style": {
+      "type": "string",
+      "minLength": 1
+    },
+    "end_card": {
+      "const": "Made with AI"
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "duration_seconds",
+          "image_prompt",
+          "motion_prompt",
+          "narration",
+          "subtitle_en"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^s[0-9]{2}$"
+          },
+          "duration_seconds": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "image_prompt": {
+            "type": "string"
+          },
+          "motion_prompt": {
+            "type": "string"
+          },
+          "narration": {
+            "type": "string"
+          },
+          "subtitle_en": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
